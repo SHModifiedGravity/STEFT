@@ -1,4 +1,4 @@
-# STEFT_BH
+# README
 
 This repository contains Mathematica notebooks
 used in the following paper:
