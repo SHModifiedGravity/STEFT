@@ -3,7 +3,7 @@
 This repository contains Mathematica notebooks
 used in the following paper:
 
-``Black hole and quasinormal modes in scalar-tensor effective field theory”
+``Black Holes and Quasinormal Modes in Scalar-Tensor Effective Field Theory”
 arXiv: 
 
 STEFT_BHandQNM.nb: 
